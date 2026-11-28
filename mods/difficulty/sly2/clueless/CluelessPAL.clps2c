@@ -17,6 +17,7 @@ Set mapPrague2Ext 0x11
 Set mapCanadaExt 0x1B
 Set mapCanada2Ext 0x20
 Set mapBlimpExt 0x26
+Set mapBlimpVault 0x2A
 Set requiredBottles 3E93F8
 Set clues 3E7D1C  // ptr to list of clue bottle coordinates
 Set pclue01x 0x90 // paris clue struct sizes are larger than the rest of the hubs (pclue = paris clue)
@@ -428,6 +429,9 @@ IF 2E4716 =: 0 // if end of loading
         Call SetClueXYZ(clue28x, clue28y, clue28z, -4379, -3268, 1088)      // tiny hill near rcclub
         Call SetClueXYZ(clue29x, clue29y, clue29z, 31, 6123, 1480)          // savupeepyu
         Call SetClueXYZ(clue30x, clue30y, clue30z, 562, -5706, 1005)        // treetop near recon
+    EI
+    IF mapID =. mapBlimpVault // Blimp vault map
+        W32 requiredBottles 10
     EI
     IF mapID =. mapBlimpExt // Blimp
         W32 requiredBottles 10
