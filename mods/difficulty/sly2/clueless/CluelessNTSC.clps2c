@@ -30,6 +30,7 @@ Set mapPrague2Ext 0x11
 Set mapCanadaExt 0x1B
 Set mapCanada2Ext 0x20
 Set mapBlimpExt 0x26
+Set mapBlimpVault 0x2A
 Set requiredBottles 3E1BF8
 Set fklist 3E1398
 Set clues 3E051C  // ptr to list of clue bottle coordinates
@@ -327,7 +328,7 @@ IF 2DD316 =: 0 // if end of loading
         Call SetClueXYZ(clue09x, clue09y, clue09z, -4158, -12143, 2501)     // high above train gate (safehouse)
         Call SetClueXYZ(clue10x, clue10y, clue10z, 1280, -7114, 747)        // tiny house before tank hill
         Call SetClueXYZ(clue11x, clue11y, clue11z, -5874, -7114, 956)       // above electric thing
-        Call SetClueXYZ(clue12x, clue12y, clue12z, -3184, -4352, 1532)      // high cliff near tankhill
+        Call SetClueXYZ(clue12x, clue12y, clue12z, -3184, -4352, 3932)      // high cliff near tankhill
         Call SetClueXYZ(clue13x, clue13y, clue13z, -1385, 1562, 4773)       // highest point of prison    
         Call SetClueXYZ(clue14x, clue14y, clue14z, 6283, -3733, 68)         // under bridge
         Call SetClueXYZ(clue15x, clue15y, clue15z, 5056, 1612, 2597)        // top of hook near eavesdropping
@@ -442,6 +443,9 @@ IF 2DD316 =: 0 // if end of loading
         Call SetClueXYZ(clue28x, clue28y, clue28z, -4379, -3268, 1088)      // tiny hill near rcclub
         Call SetClueXYZ(clue29x, clue29y, clue29z, 31, 6123, 1480)          // savupeepyu
         Call SetClueXYZ(clue30x, clue30y, clue30z, 562, -5706, 1005)        // treetop near recon
+    EI
+    IF mapID =. mapBlimpVault // Blimp vault map
+        W32 requiredBottles 10
     EI
     IF mapID =. mapBlimpExt // Blimp
         W32 requiredBottles 10
