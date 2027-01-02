@@ -1,0 +1,113 @@
+Set MapID 0x3E1110
+Set JobID 0x2DEB40
+Set CheckpointID 0x2DEB48
+Set TaskID 0x2DEB44
+Set c_sawmill_macro 0x488080
+Set c_sawmill_mulch_robot_war 0x48B89C
+Set RCCombatClub 0xBFF
+Set t7_robot_war_sly_get_costume 0xC06
+
+SR "[RC Combat Club Cutscene Fixes]"
+
+If MapID =. 0x21
+
+    WP32 c_sawmill_macro,0x0,0x2254 0x3
+
+    WP32 c_sawmill_macro,0x14,0x8D0 0x16
+    WP32 c_sawmill_macro,0x14,0x8E0 0x83CC
+    WP32 c_sawmill_macro,0x14,0x8E8 0x8299
+
+    WP32 c_sawmill_macro,0x12C,0x1A0 0x7
+    WP32 c_sawmill_macro,0x12C,0x1F0 0x9
+    WP32 c_sawmill_macro,0x12C,0x200 0x838B
+    WP32 c_sawmill_macro,0x12C,0x240 0x2C
+    WP32 c_sawmill_macro,0x12C,0x250 0x8299
+    WP32 c_sawmill_macro,0x12C,0x290 0x16
+    WP32 c_sawmill_macro,0x12C,0x2A0 0x83CE
+    WP32 c_sawmill_macro,0x12C,0x2A8 0x8299
+
+    If JobID =: RCCombatClub && CheckpointID =. t7_robot_war_sly_get_costume && TaskID =. t7_robot_war_sly_get_costume
+
+        WP32 c_sawmill_mulch_robot_war,0x20,0x60 0xBF083836
+        WP32 c_sawmill_mulch_robot_war,0x20,0x64 0xBF58BFCD
+        WP32 c_sawmill_mulch_robot_war,0x20,0x68 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x70 0x3F58BFCD
+        WP32 c_sawmill_mulch_robot_war,0x20,0x74 0xBF083836
+        WP32 c_sawmill_mulch_robot_war,0x20,0x78 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x80 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x84 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x88 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x20,0x90 0x46A0E5FE
+        WP32 c_sawmill_mulch_robot_war,0x20,0x94 0xC473E9B5
+        WP32 c_sawmill_mulch_robot_war,0x20,0x98 0x44CE47EC
+
+        WP32 c_sawmill_mulch_robot_war,0x24,0x60 0x3C09171B
+        WP32 c_sawmill_mulch_robot_war,0x24,0x64 0xBF7FFDB5
+        WP32 c_sawmill_mulch_robot_war,0x24,0x68 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x70 0x3F7FFDB5
+        WP32 c_sawmill_mulch_robot_war,0x24,0x74 0x3C09171B
+        WP32 c_sawmill_mulch_robot_war,0x24,0x78 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x80 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x84 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x88 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0x90 0x4698C18B
+        WP32 c_sawmill_mulch_robot_war,0x24,0x94 0xC483308A
+        WP32 c_sawmill_mulch_robot_war,0x24,0x98 0x44E14D03
+        WP32 c_sawmill_mulch_robot_war,0x24,0xA0 0x3C09171B
+        WP32 c_sawmill_mulch_robot_war,0x24,0xA4 0xBF7FFDB5
+        WP32 c_sawmill_mulch_robot_war,0x24,0xA8 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xB0 0x3F7FFDB5
+        WP32 c_sawmill_mulch_robot_war,0x24,0xB4 0x3C09171B
+        WP32 c_sawmill_mulch_robot_war,0x24,0xB8 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xC0 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xC4 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xC8 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0xD0 0x4698C18B
+        WP32 c_sawmill_mulch_robot_war,0x24,0xD4 0xC483308A
+        WP32 c_sawmill_mulch_robot_war,0x24,0xD8 0x44E14D03
+    
+    EndIf
+
+    If JobID =: RCCombatClub && CheckpointID !. t7_robot_war_sly_get_costume && TaskID !. t7_robot_war_sly_get_costume
+    
+        WP32 c_sawmill_mulch_robot_war,0x20,0x60 0xBE9A0088
+        WP32 c_sawmill_mulch_robot_war,0x20,0x64 0xBF742527
+        WP32 c_sawmill_mulch_robot_war,0x20,0x68 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x70 0x3F742527
+        WP32 c_sawmill_mulch_robot_war,0x20,0x74 0xBE9A0088
+        WP32 c_sawmill_mulch_robot_war,0x20,0x78 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x80 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x84 0x0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x88 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x20,0x90 0x469C7390
+        WP32 c_sawmill_mulch_robot_war,0x20,0x94 0xC4AD9AF0
+        WP32 c_sawmill_mulch_robot_war,0x20,0x98 0x444FCFC9
+
+        WP32 c_sawmill_mulch_robot_war,0x24,0x60 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0x64 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x68 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x70 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x74 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0x78 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x80 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x84 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0x88 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0x90 0x46A1C0B8
+        WP32 c_sawmill_mulch_robot_war,0x24,0x94 0x450F2211
+        WP32 c_sawmill_mulch_robot_war,0x24,0x98 0x448D4000
+        WP32 c_sawmill_mulch_robot_war,0x24,0xA0 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0xA4 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xA8 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xB0 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xB4 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0xB8 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xC0 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xC4 0x0
+        WP32 c_sawmill_mulch_robot_war,0x24,0xC8 0x3F800000
+        WP32 c_sawmill_mulch_robot_war,0x24,0xD0 0x46A1C0B8
+        WP32 c_sawmill_mulch_robot_war,0x24,0xD4 0x450F2211
+        WP32 c_sawmill_mulch_robot_war,0x24,0xD8 0x448D4000
+    
+    EndIf
+
+EndIf
